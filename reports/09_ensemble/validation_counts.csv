@@ -1,0 +1,13 @@
+method,vertical,dialogues,correct,predicted,actual,fixed,regressed
+03,Goods,908,303,323,315,0,0
+03,Transport,1431,714,770,744,0,0
+03,Realty,687,144,169,157,0,0
+03,Services,593,42,53,47,0,0
+A,Goods,908,301,317,315,5,2
+A,Transport,1431,711,755,744,14,8
+A,Realty,687,143,164,157,5,2
+A,Services,593,40,49,47,3,3
+B,Goods,908,303,317,315,5,0
+B,Transport,1431,706,751,744,14,11
+B,Realty,687,145,164,157,6,1
+B,Services,593,39,47,47,3,3

@@ -1,0 +1,12 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+.ruff_cache/
+.ipynb_checkpoints/
+/dist/
+
+/data/
+/artifacts/
+/answer*.csv
+*.safetensors
